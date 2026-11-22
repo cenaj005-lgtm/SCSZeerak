@@ -1,11 +1,5 @@
-1.1.0.1
-Barcode labels: printing no longer freezes the window - the job runs on a background thread and clicks made meanwhile are ignored. 20x10 labels keep the price in its own column, the content is shifted left to fit, padding is symmetric, and the barcode numbers stay inside the sticker.
-
-1.1.0.0
-Purchase form: Pashto text in the confirmation and warning messages was showing as garbage characters (source text was corrupted) and is correct again. Includes the latest barcode printing fixes.
-
 1.0.9.9
-Purchase barcodes: one press of a row's Print button sent two print jobs, so Qty 10 came out as 20 stickers. It now prints exactly the quantity, the row Delete button can no longer remove a second line from one click, and the product description is cached so printing no longer freezes for about a second per label.
+Phone: saves the shop name and contact and carries the remembered session across an IP change; added six-hour low-stock notifications with Android notification permission. Updater 1.0.0.4 skips existing files when the version is unchanged, can optionally skip existing DLLs, and repairs missing files only. Settings > Database Settings > Delete data now backs up the database first and aborts if the backup fails; the deletion list now covers barcode logs/reservations, notes, audits, workshop, clinic, laptop-receiving and other newer tables. Advertising remains removed.
 
 1.0.9.8
 Removed all advertising code from the Android app: AdMob, UMP consent, ad unit IDs, banner layout, and ad SDK dependencies. Rebuilt the ad-free APK (versionCode 2) and desktop package with the APK embedded. Updater 1.0.0.3 skips existing files when the product version is unchanged, repairs only missing files, and downloads all listed files when the version changes. Web permissions, iPhone/PWA support, and invoice profit fixes retained.
