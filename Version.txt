@@ -1,3 +1,6 @@
+1.1.0.0
+Backup Settings page: automatic database backup at 2 PM and when the program is closed, silent WhatsApp sending through a private WhatsApp Web session, Google Drive copy with the built-in client, and a Backup page in the shop phone app. Settings menu rebuilt into Shop, Alerts and devices, and Data and backup groups. Invoice A4 fixes: stamp on the FARID template and correct PDF page scaling. LAN shop database and notification fixes included.
+
 1.0.9.9
 Phone: saves the shop name and contact and carries the remembered session across an IP change; added six-hour low-stock notifications with Android notification permission. Updater 1.0.0.4 skips existing files when the version is unchanged, can optionally skip existing DLLs, and repairs missing files only. Settings > Database Settings > Delete data now backs up the database first and aborts if the backup fails; the deletion list now covers barcode logs/reservations, notes, audits, workshop, clinic, laptop-receiving and other newer tables. Advertising remains removed.
 
