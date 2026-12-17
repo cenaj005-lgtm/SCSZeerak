@@ -1,3 +1,6 @@
+1.1.0.1
+Admin recovery: shops with no active administrator get a recovery administrator login on update.
+
 1.1.0.0
 Backup Settings page: automatic database backup at 2 PM and when the program is closed, silent WhatsApp sending through a private WhatsApp Web session, Google Drive copy with the built-in client, and a Backup page in the shop phone app. Settings menu rebuilt into Shop, Alerts and devices, and Data and backup groups. Invoice A4 fixes: stamp on the FARID template and correct PDF page scaling. LAN shop database and notification fixes included.
 
