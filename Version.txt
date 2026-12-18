@@ -1,3 +1,6 @@
+1.1.0.2
+Fixed startup failures on some PCs and improved the login screen and taskbar icon. The license-expired screen now shows the old license dates and the SHAL Computer System contact number. Included the latest purchase lookup, party suggestion, ledger navigation and Notes page fixes. Updater 1.0.0.5 is included.
+
 1.1.0.1
 Admin recovery: shops with no active administrator get a recovery administrator login on update.
 
