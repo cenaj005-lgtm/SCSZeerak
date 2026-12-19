@@ -1,3 +1,6 @@
+1.1.0.3
+Invoice, Quotation and Purchase: pressing Enter on an incomplete customer or supplier name without choosing a suggestion now opens the New Customer/New Supplier dialog instead of selecting the first match. Exact names and phone numbers still select the existing party.
+
 1.1.0.2
 Fixed startup failures on some PCs and improved the login screen and taskbar icon. The license-expired screen now shows the old license dates and the SHAL Computer System contact number. Included the latest purchase lookup, party suggestion, ledger navigation and Notes page fixes. Updater 1.0.0.5 is included.
 
