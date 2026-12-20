@@ -1,3 +1,6 @@
+1.1.0.6
+Track Selling now defaults to off (enable it in Settings when needed). Invoice/Return History and Customer Ledger now show the linked Salesman when the Salesman module is enabled; Invoice/Quotation/Purchase History show each document's item categories, one per line, when the category feature is enabled. Includes the 1.1.0.5 fixes.
+
 1.1.0.5
 Quotation: product category and description now show, and a quotation can be transferred to a new invoice. Invoice, quotation and tracked-selling lookups now treat nvarchar amount and quantity columns safely, including fractional values such as 307.5, fixing the remaining conversion errors. No database column types were changed. Includes the 1.1.0.4 fixes.
 
