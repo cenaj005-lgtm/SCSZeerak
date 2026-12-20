@@ -1,3 +1,6 @@
+1.1.0.7
+Thermal invoice print: fixed the missing invoice number line. Saved invoices now print their invoice number; unsaved drafts show New invoice instead of omitting the header line. Includes the 1.1.0.6 changes.
+
 1.1.0.6
 Track Selling now defaults to off (enable it in Settings when needed). Invoice/Return History and Customer Ledger now show the linked Salesman when the Salesman module is enabled; Invoice/Quotation/Purchase History show each document's item categories, one per line, when the category feature is enabled. Includes the 1.1.0.5 fixes.
 
