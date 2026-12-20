@@ -1,3 +1,6 @@
+1.1.0.5
+Quotation: product category and description now show, and a quotation can be transferred to a new invoice. Invoice, quotation and tracked-selling lookups now treat nvarchar amount and quantity columns safely, including fractional values such as 307.5, fixing the remaining conversion errors. No database column types were changed. Includes the 1.1.0.4 fixes.
+
 1.1.0.4
 Invoice and Quotation: fixed fractional stock quantities (such as 307.5) causing product lookup errors. Settings > Barcode Settings: fixed the Save button disappearing at 150% DPI and narrow window sizes. Includes the customer and supplier Enter-to-add fix from 1.1.0.3.
 
