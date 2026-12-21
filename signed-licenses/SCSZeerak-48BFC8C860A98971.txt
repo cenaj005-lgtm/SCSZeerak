@@ -1,7 +1,0 @@
-Product: SCS Zeerak
-Machine ID (fingerprint): 48BFC8C860A98971
-MAC Address: (not recorded)
-Start Date: 2026-04-04
-End Date: 2026-05-04
-License ID: 7
-License File: SCSZeerak-48BFC8C860A98971.lic
