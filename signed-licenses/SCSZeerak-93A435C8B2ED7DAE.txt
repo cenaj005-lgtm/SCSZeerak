@@ -1,0 +1,7 @@
+Product: SCS Zeerak
+Machine ID (fingerprint): 93A435C8B2ED7DAE
+MAC Address: (not recorded)
+Start Date: 2013-01-01
+End Date: 2014-01-01
+License ID: 59
+License File: SCSZeerak-93A435C8B2ED7DAE.lic

@@ -1,0 +1,7 @@
+Product: SCS Zeerak
+Machine ID (fingerprint): C61DB3D3014CC0D5
+MAC Address: (not recorded)
+Start Date: 2026-05-11
+End Date: 2026-05-26
+License ID: 3
+License File: SCSZeerak-C61DB3D3014CC0D5.lic

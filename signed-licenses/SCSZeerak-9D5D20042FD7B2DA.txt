@@ -1,0 +1,7 @@
+Product: SCS Zeerak
+Machine ID (fingerprint): 9D5D20042FD7B2DA
+MAC Address: (not recorded)
+Start Date: 2026-06-08
+End Date: 2027-06-08
+License ID: 1
+License File: SCSZeerak-9D5D20042FD7B2DA.lic

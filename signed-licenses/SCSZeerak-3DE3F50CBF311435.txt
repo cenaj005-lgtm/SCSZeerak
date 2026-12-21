@@ -1,0 +1,7 @@
+Product: SCS Zeerak
+Machine ID (fingerprint): 3DE3F50CBF311435
+MAC Address: (not recorded)
+Start Date: 2026-01-01
+End Date: 2026-02-28
+License ID: 25
+License File: SCSZeerak-3DE3F50CBF311435.lic

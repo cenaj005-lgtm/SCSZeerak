@@ -1,0 +1,7 @@
+Product: SCS Zeerak
+Machine ID (fingerprint): 52591AD7353DBEF7
+MAC Address: (not recorded)
+Start Date: 2026-09-16
+End Date: 2027-09-16
+License ID: 45
+License File: SCSZeerak-52591AD7353DBEF7.lic

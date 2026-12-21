@@ -1,0 +1,7 @@
+Product: SCS Zeerak
+Machine ID (fingerprint): 9514E255866D74CD
+MAC Address: (not recorded)
+Start Date: 2019-03-19
+End Date: 2019-04-05
+License ID: 17
+License File: SCSZeerak-9514E255866D74CD.lic

@@ -1,0 +1,7 @@
+Product: SCS Zeerak
+Machine ID (fingerprint): 1C408CAFC623089D
+MAC Address: (not recorded)
+Start Date: 2026-01-01
+End Date: 2027-02-10
+License ID: 28
+License File: SCSZeerak-1C408CAFC623089D.lic
