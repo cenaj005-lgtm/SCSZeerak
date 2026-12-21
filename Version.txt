@@ -1,3 +1,6 @@
+1.1.0.8
+Signed offline licence (.lic) support, with the existing product-key and registry licences still accepted. Notes calculator now accepts keyboard input and includes Copy (Ctrl+C). Updater 1.0.0.6 downloads the signed licence file for this PC during update checks. Includes the 1.1.0.7 changes.
+
 1.1.0.7
 Thermal invoice print: fixed the missing invoice number line. Saved invoices now print their invoice number; unsaved drafts show New invoice instead of omitting the header line. Includes the 1.1.0.6 changes.
 
