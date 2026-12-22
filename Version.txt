@@ -1,3 +1,6 @@
+1.1.0.10
+Thermal invoice print: new invoices now print the loaded next invoice number instead of the "New invoice" placeholder. Saved invoices keep their saved number. Includes all 1.1.0.9 changes.
+
 1.1.0.9
 Invoice printing: fixed Total Balance to sum the customer's previous balance with the current invoice balance. Overpayments continue to reduce the previous balance. Includes all 1.1.0.8 changes.
 
