@@ -1,3 +1,6 @@
+1.1.0.9
+Invoice printing: fixed Total Balance to sum the customer's previous balance with the current invoice balance. Overpayments continue to reduce the previous balance. Includes all 1.1.0.8 changes.
+
 1.1.0.8
 Signed offline licence (.lic) support, with the existing product-key and registry licences still accepted. Notes calculator now accepts keyboard input and includes Copy (Ctrl+C). Updater 1.0.0.7 downloads the signed licence file for this PC during update checks and records the Phase 1 acknowledgement. Includes the 1.1.0.7 changes.
 
