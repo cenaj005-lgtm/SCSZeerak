@@ -1,3 +1,6 @@
+1.1.0.11
+Customer balance limits: new Ledgers overview showing every customer's effective per-currency limit with Change limit, plus all-customer defaults; Customer Ledger entries and edits now enforce the same limit as invoices. Adds invoice/quotation document discounts, customer/supplier party search with sales to suppliers, editable ledger entries, quick-add customer limits, responsive customer registration, notification customer Total Balance and Short Expire alerts, plus LAN licensing, registered-folder and Invoice Track Selling fixes. Includes all 1.1.0.10 changes.
+
 1.1.0.10
 Thermal invoice print: new invoices now print the loaded next invoice number instead of the "New invoice" placeholder. Saved invoices keep their saved number. Includes all 1.1.0.9 changes.
 
