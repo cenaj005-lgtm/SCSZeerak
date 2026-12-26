@@ -1,3 +1,6 @@
+1.1.0.12
+Sales Report: Available QTY now shows the product's total current stock across all its stock rows for sales and returns. WhatsApp: send the customer an invoice message after each sale, and Ledgers now has a WhatsApp button that sends the visible ledger report as a PDF. Google Drive backup uses the built-in OAuth client with clearer sign-in/expiry messages. Standalone works with LocalDB after switching from SQL Server. License Manager: LAN scs_lan grant uses the SQL instance entered in the form, checks mixed-mode authentication, and fixes Tailor POS signed-licence export and database switching. Includes all 1.1.0.11 changes.
+
 1.1.0.11
 Customer balance limits: new Ledgers overview showing every customer's effective per-currency limit with Change limit, plus all-customer defaults; Customer Ledger entries and edits now enforce the same limit as invoices. Adds invoice/quotation document discounts, customer/supplier party search with sales to suppliers, editable ledger entries, quick-add customer limits, responsive customer registration, notification customer Total Balance and Short Expire alerts, plus LAN licensing, registered-folder and Invoice Track Selling fixes. Includes all 1.1.0.10 changes.
 
