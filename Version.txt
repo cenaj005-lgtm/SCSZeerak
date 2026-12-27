@@ -1,3 +1,6 @@
+1.1.0.14
+Avast follow-up: rebuilt and republished the release to replace the binary CyberCapture flagged. The new protected EXE was allowed by Avast on the build PC. Includes all 1.1.0.13 changes and the invoice Total Balance fix (32,710 + 2,940 = 35,650 AFG).
+
 1.1.0.13
 Invoice print: Total Balance now adds the previous outstanding balance to this invoice's unpaid amount (32,710 + 2,940 = 35,650 AFG). Previous balances are shown as positive amounts owed; returns and overpayments reduce the total. Includes all 1.1.0.12 changes.
 
