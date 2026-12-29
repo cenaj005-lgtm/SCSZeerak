@@ -1,3 +1,6 @@
+1.1.0.16
+WhatsApp: startup warm-up now loads the saved WhatsApp Web chat list in the background as soon as Zeerak opens, so a phone that was offline for a long time has time to finish syncing before the first invoice, Ledger or backup send. Invoice WhatsApp messages now use a professional receipt layout with invoice number, date, customer name, numbered items, invoice total, paid amount, previous balance and total balance. Includes all 1.1.0.15 changes.
+
 1.1.0.15
 WhatsApp: Ledger PDF files, customer invoice messages and WhatsApp backups now wait for WhatsApp to confirm Sent/Delivered/Read before reporting success and closing the browser, fixing messages that showed "Something went wrong". Fixed the current attachment preview Send button, caption input and file-send verification, and handle WhatsApp Web's beforeunload prompt when opening a chat. Added a sending progress bar to the Ledger screen and WhatsApp Backup settings. Includes all 1.1.0.14 changes.
 
