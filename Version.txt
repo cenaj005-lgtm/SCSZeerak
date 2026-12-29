@@ -1,3 +1,6 @@
+1.1.0.15
+WhatsApp: Ledger PDF files, customer invoice messages and WhatsApp backups now wait for WhatsApp to confirm Sent/Delivered/Read before reporting success and closing the browser, fixing messages that showed "Something went wrong". Fixed the current attachment preview Send button, caption input and file-send verification, and handle WhatsApp Web's beforeunload prompt when opening a chat. Added a sending progress bar to the Ledger screen and WhatsApp Backup settings. Includes all 1.1.0.14 changes.
+
 1.1.0.14
 Avast follow-up: rebuilt and republished the release to replace the binary CyberCapture flagged. The new protected EXE was allowed by Avast on the build PC. Includes all 1.1.0.13 changes and the invoice Total Balance fix (32,710 + 2,940 = 35,650 AFG).
 
