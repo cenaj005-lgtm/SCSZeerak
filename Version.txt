@@ -1,3 +1,6 @@
+1.1.0.17
+Product search opens at full width and fits its content columns (Name, Qty, Batch, Expiry, Purchase Price and Sale Price), scrolling horizontally only when needed. WhatsApp: CustomerID 1 invoices now go to the owner WhatsApp number saved under Backup Settings; saving a Ledger entry queues its details to the selected contact's Mobile. Customer messages stay queued while WhatsApp is offline, expired sessions are detected, numbers that are not on WhatsApp are skipped, and temporarily failed messages move to the back of the queue so one failed send never blocks later customers. Includes all 1.1.0.16 changes.
+
 1.1.0.16
 WhatsApp: startup warm-up now loads the saved WhatsApp Web chat list in the background as soon as Zeerak opens, so a phone that was offline for a long time has time to finish syncing before the first invoice, Ledger or backup send. Invoice WhatsApp messages now use a professional receipt layout with invoice number, date, customer name, numbered items, invoice total, paid amount, previous balance and total balance. Includes all 1.1.0.15 changes.
 
