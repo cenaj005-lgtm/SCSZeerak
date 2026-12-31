@@ -1,3 +1,6 @@
+1.1.0.18
+Customer registration: searching a customer name in Pashto now shows matching results. WhatsApp messages now end with the Database Powered by SHAL COMPUTER SYSTEM footer. Includes all 1.1.0.17 changes.
+
 1.1.0.17
 Product search opens at full width and fits its content columns (Name, Qty, Batch, Expiry, Purchase Price and Sale Price), scrolling horizontally only when needed. WhatsApp: CustomerID 1 invoices now go to the owner WhatsApp number saved under Backup Settings; saving a Ledger entry queues its details to the selected contact's Mobile. Customer messages stay queued while WhatsApp is offline, expired sessions are detected, numbers that are not on WhatsApp are skipped, and temporarily failed messages move to the back of the queue so one failed send never blocks later customers. Includes all 1.1.0.16 changes.
 
