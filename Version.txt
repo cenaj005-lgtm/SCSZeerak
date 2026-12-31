@@ -1,3 +1,6 @@
+1.1.0.19
+WhatsApp invoice messages now include each item's barcode, description and price (barcode and description when available). Includes all 1.1.0.18 changes.
+
 1.1.0.18
 Customer registration: searching a customer name in Pashto now shows matching results. WhatsApp messages now end with the Database Powered by SHAL COMPUTER SYSTEM footer. Includes all 1.1.0.17 changes.
 
