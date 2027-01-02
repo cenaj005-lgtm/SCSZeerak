@@ -1,3 +1,6 @@
+1.1.0.20
+New Set Today's Currency dialog (Settings > Set Today's Currency) makes changing the shop currency and today's USD, PKR and AED rates easier. Press F6 on the Invoice screen to open it and update the open invoice's rate immediately. The option and F6 are hidden when multi-currency is off. Old prices and saved bills are not converted. Includes all 1.1.0.19 changes.
+
 1.1.0.19
 WhatsApp invoice messages now include each item's barcode, description and price (barcode and description when available). Includes all 1.1.0.18 changes.
 
