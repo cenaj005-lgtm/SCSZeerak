@@ -1,3 +1,6 @@
+1.1.0.21
+Invoice: the bottom shortcut bar now lists F6 Today's Currency when multi-currency is enabled in Settings. Includes all 1.1.0.20 changes.
+
 1.1.0.20
 New Set Today's Currency dialog (Settings > Set Today's Currency) makes changing the shop currency and today's USD, PKR and AED rates easier. Press F6 on the Invoice screen to open it and update the open invoice's rate immediately. The option and F6 are hidden when multi-currency is off. Old prices and saved bills are not converted. Includes all 1.1.0.19 changes.
 
